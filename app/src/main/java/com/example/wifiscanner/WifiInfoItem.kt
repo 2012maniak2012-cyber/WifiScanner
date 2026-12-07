@@ -59,7 +59,7 @@ fun ScanResult.toItem(): WifiInfoItem {
         channelWidthMhz = width,
         security = sec,
         standard = std,
-        linkSpeedMbps = linkSpeed,
+        linkSpeedMbps = txLinkSpeedMbps,
         isHidden = SSID.isNullOrBlank(),
         capabilities = capabilities,
         timestamp = timestamp
