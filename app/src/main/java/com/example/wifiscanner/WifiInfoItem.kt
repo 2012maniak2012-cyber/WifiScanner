@@ -12,7 +12,6 @@ data class WifiInfoItem(
     val channelWidthMhz: Int,
     val security: String,
     val standard: String,
-    val linkSpeedMbps: Int,
     val isHidden: Boolean,
     val capabilities: String,
     val timestamp: Long
@@ -59,7 +58,6 @@ fun ScanResult.toItem(): WifiInfoItem {
         channelWidthMhz = width,
         security = sec,
         standard = std,
-        linkSpeedMbps = txLinkSpeedMbps,
         isHidden = SSID.isNullOrBlank(),
         capabilities = capabilities,
         timestamp = timestamp

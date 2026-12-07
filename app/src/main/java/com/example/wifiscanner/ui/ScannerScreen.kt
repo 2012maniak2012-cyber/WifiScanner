@@ -127,7 +127,6 @@ fun ScannerScreen() {
                                 Spacer(Modifier.height(6.dp))
                                 Text("BSSID: ${w.bssid}", style = MaterialTheme.typography.bodySmall)
                                 Text("Ширина: ${w.channelWidthMhz} МГц", style = MaterialTheme.typography.bodySmall)
-                                Text("Link speed: ${w.linkSpeedMbps} Mbps", style = MaterialTheme.typography.bodySmall)
                                 Text("Capabilities: ${w.capabilities}", style = MaterialTheme.typography.bodySmall)
                             }
                         }
